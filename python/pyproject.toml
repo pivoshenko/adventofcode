@@ -14,10 +14,10 @@ dependencies = []
 
 [dependency-groups]
 dev = ["ipdb~=0.13.13", "ipython~=9.18.1", "uv-upsync~=2.4.2", "watchdog~=7.1.0"]
-formatters = ["ruff~=0.17.4"]
-linters = ["ruff~=0.17.4", "ty~=0.0.99"]
+formatters = ["ruff~=0.17.6"]
+linters = ["ruff~=0.17.6", "ty~=0.0.107"]
 tests = [
-  "coverage[toml]~=7.17.2",
+  "coverage[toml]~=7.17.3",
   "pytest~=9.2.0",
   "pytest-cov~=7.1.0",
   "pytest-mock~=3.17.0",
