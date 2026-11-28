@@ -71,14 +71,20 @@ This project uses [`just`](https://github.com/casey/just) as its task runner. Ru
 | `install-py` | Installs Python dependencies |
 | `format` | Formats code in both stacks |
 | `format-ex` | Formats Elixir code |
-| `format-py` | Upgrades Python syntax to 3.13 and formats it |
-| `lint` | Lints the Python code (Elixir has no lint recipe) |
+| `format-py` | Upgrades Python syntax to 3.14 and formats it |
+| `lint` | Lints code in both stacks |
+| `lint-ex` | Checks Elixir formatting without rewriting anything |
 | `lint-py` | Lints and type-checks the Python code |
 | `test` | Runs tests for both stacks |
 | `test-ex` | Runs Elixir tests |
 | `test-py` | Runs Python tests |
-| `check` | Runs `lint` then `test` |
-| `update` | Updates Python dependencies (Elixir has no update recipe) |
+| `audit` | Checks dependencies in both stacks for known problems |
+| `audit-ex` | Checks the Elixir dependencies for retired Hex packages |
+| `audit-py` | Checks the Python dependencies for known vulnerabilities (uv) |
+| `check` | Runs `lint`, `audit`, then `test` |
+| `refresh` | Runs `install`, `update`, `format`, then `check` |
+| `update` | Updates dependencies in both stacks |
+| `update-ex` | Updates every Elixir dependency to the newest allowed version |
 | `update-py` | Upgrades the `uv` lockfile and syncs it with `uv-upsync` |
 | `benchmark-ex-solution YEAR DAY PART` | Benchmarks a single Elixir solution with `hyperfine` |
 | `benchmark-ex-year YEAR` | Benchmarks every solved Elixir day/part pair for a year |

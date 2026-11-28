@@ -9,8 +9,7 @@ Personal [Advent of Code](https://adventofcode.com) solutions. Two independent s
 ## Read This First
 
 - **real inputs cannot be fetched.** `data/inputs/` is gitignored, AoC serves inputs only behind a session cookie, and there is no download recipe here. Ask for the file, or work from `data/examples/`. Never commit an input
-- **`just test-ex` runs every Elixir solution.** There is no `test/` directory, but `mix test` compiles `lib/**/*.ex` first, and those files are top-level scripts, so compiling them *executes* them. Without `data/inputs/` the compile aborts with `** (File.Error) could not read file "../data/inputs/year_2025/day_01.txt"` before any test collection. With the inputs present it runs every solved part, then reports `There are no tests to run`
-- **therefore `just check` cannot pass on a checkout without inputs** - it is `lint` then `test`, and `test` reaches `test-ex`. `just lint` and `just test-py` are the parts that run anywhere
+- **`just test-ex` runs every Elixir solution.** There is no `test/` directory, but `mix test` compiles `lib/**/*.ex` first, and those files are top-level scripts, so compiling them *executes* them. Without `data/inputs/` the recipe skips `mix test` and prints a notice, so `just test` and `just check` pass on a fresh checkout but exercise only Python. With the inputs present it runs every solved part, then reports `There are no tests to run`. A partial `data/inputs/` still aborts the compile with `** (File.Error) could not read file "../data/inputs/year_2025/day_<DD>.txt"`
 - **Elixir solutions must be run from inside `elixir/`** - the input path is hardcoded relative to that directory
 
 ## Running Things
