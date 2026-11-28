@@ -4,20 +4,18 @@ version = "0.0.0"
 description = "adventofcode"
 license = { text = "MIT" }
 authors = [{ name = "Volodymyr Pivoshenko", email = "contact@pivoshenko.dev" }]
-requires-python = ">=3.13"
+requires-python = ">=3.14"
 classifiers = [
   "Programming Language :: Python :: 3 :: Only",
-  "Programming Language :: Python :: 3.13",
   "Programming Language :: Python :: 3.14",
 ]
 dependencies = []
 
 [dependency-groups]
-dev = ["ipdb~=0.13.13", "ipython~=9.18.1", "uv-upsync~=2.4.2", "watchdog~=7.1.0"]
+dev = ["ipdb~=0.13.13", "ipython~=9.19.1"]
 formatters = ["ruff~=0.17.6"]
-linters = ["ruff~=0.17.6", "ty~=0.0.107"]
+linters = ["ruff~=0.17.6", "ty~=0.0.112"]
 tests = [
-  "coverage[toml]~=7.17.3",
   "pytest~=9.2.0",
   "pytest-cov~=7.1.0",
   "pytest-mock~=3.17.0",
@@ -26,7 +24,7 @@ tests = [
 ]
 
 [tool.ruff]
-target-version = "py313"
+target-version = "py314"
 line-length = 100
 fix = true
 unsafe-fixes = true
@@ -59,7 +57,7 @@ lint.isort.lines-between-types = 1
 lint.isort.required-imports = ["from __future__ import annotations"]
 
 [tool.ty]
-environment.python-version = "3.13"
+environment.python-version = "3.14"
 
 [tool.pytest]
 ini_options.testpaths = ["."]
