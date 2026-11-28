@@ -1,49 +1,13 @@
 default:
     @just --list
 
-install: install-ex install-py
+audit: audit-ex audit-py
 
-install-ex:
-    cd elixir && mix deps.get
-
-install-py:
-    cd python && uv sync --all-groups --all-extras
-
-format: format-ex format-py
-
-format-ex:
-    cd elixir && mix format
-
-format-py:
-    cd python && uv run ruff check --fix .
-    cd python && uv run ruff format .
-
-lint: lint-py
-
-lint-py:
-    cd python && uv run ruff check .
-    cd python && uv run ty check .
-
-audit: audit-py
+audit-ex:
+    cd elixir && mix hex.audit
 
 audit-py:
     cd python && uv audit --preview-features audit-command
-
-test: test-ex test-py
-
-test-ex:
-    @cd elixir && ([ -f .no-tests ] && echo "skipping (.no-tests sentinel)" || mix test)
-
-test-py:
-    @cd python && ([ -f .no-tests ] && echo "skipping (.no-tests sentinel)" || uv run pytest .)
-
-check: lint test
-
-update: update-py
-
-update-py:
-    cd python && uv lock --upgrade
-    cd python && uv run uv-upsync
 
 benchmark-ex-solution YEAR DAY PART:
     hyperfine --warmup 3 "cd elixir && elixir lib/year_{{ YEAR }}/day_{{ DAY }}/part_{{ PART }}.ex"
@@ -66,3 +30,50 @@ benchmark-ex-year YEAR:
     just benchmark-ex-solution {{ YEAR }} 10 01
     just benchmark-ex-solution {{ YEAR }} 11 01
     just benchmark-ex-solution {{ YEAR }} 12 01
+
+check: lint audit test
+
+format: format-ex format-py
+
+format-ex:
+    cd elixir && mix format
+
+format-py:
+    cd python && uv run ruff check --fix .
+    cd python && uv run ruff format .
+
+install: install-ex install-py
+
+install-ex:
+    cd elixir && mix deps.get
+
+install-py:
+    cd python && uv sync --all-groups --all-extras
+
+lint: lint-ex lint-py
+
+lint-ex:
+    cd elixir && mix format --check-formatted
+
+lint-py:
+    cd python && uv run ruff check .
+    cd python && uv run ty check .
+
+refresh: install update format check
+
+test: test-ex test-py
+
+test-ex:
+    @cd elixir && if [ -d ../data/inputs ]; then mix test; else echo "skipping test-ex: data/inputs/ is missing"; fi
+
+test-py:
+    cd python && uv run pytest .
+
+update: update-ex update-py
+
+update-ex:
+    cd elixir && mix deps.update --all
+
+update-py:
+    cd python && uv lock --upgrade
+    cd python && uvx uv-upsync@latest
