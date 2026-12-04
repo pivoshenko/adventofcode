@@ -1,10 +1,16 @@
-/_build
-/cover
-/deps
-/doc
-/.fetch
+# https://github.com/github/gitignore/blob/main/Elixir.gitignore
+
+# == ElixirLS ==
+.elixir_ls/
+
+# == Mix ==
+/_build/
+/cover/
+/deps/
+/doc/
+/tmp/
 erl_crash.dump
 *.ez
+*.tar
 *.beam
 /config/*.secret.exs
-.elixir_ls/
