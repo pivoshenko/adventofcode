@@ -78,9 +78,10 @@ This project uses [`just`](https://github.com/casey/just) as its task runner. Ru
 | `test` | Runs tests for both stacks |
 | `test-ex` | Runs Elixir tests |
 | `test-py` | Runs Python tests |
-| `audit` | Checks dependencies in both stacks for known problems |
+| `audit` | Checks dependencies in both stacks for known problems and the git history for leaked secrets |
 | `audit-ex` | Checks the Elixir dependencies for retired Hex packages |
 | `audit-py` | Checks the Python dependencies for known vulnerabilities (uv) |
+| `audit-leaks` | Scans the git history for leaked secrets with betterleaks |
 | `check` | Runs `lint`, `audit`, then `test` |
 | `refresh` | Runs `install`, `update`, `format`, then `check` |
 | `update` | Updates dependencies in both stacks |
