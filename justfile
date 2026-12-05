@@ -1,13 +1,16 @@
 default:
     @just --list
 
-audit: audit-ex audit-py
+audit: audit-ex audit-py audit-leaks
 
 audit-ex:
     cd elixir && mix hex.audit
 
 audit-py:
     cd python && uv audit --preview-features audit-command
+
+audit-leaks:
+    betterleaks git . --no-banner --redact
 
 benchmark-ex-solution YEAR DAY PART:
     hyperfine --warmup 3 "cd elixir && elixir lib/year_{{ YEAR }}/day_{{ DAY }}/part_{{ PART }}.ex"
