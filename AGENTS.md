@@ -62,6 +62,5 @@ Elixir solutions read the real input only. They have no example-based test path,
 Two files outside the solution need updating:
 
 - `README.md` - the benchmark row for that day/part, and the star badge for the year. Numbers come from `just benchmark-ex-*` (3 warm-ups, file I/O and parsing included, real input not the example)
-- `justfile` - `benchmark-ex-year` is a hardcoded list of `benchmark-ex-solution` calls, one per solved part, so a new part is not benchmarked until a line is added
 
 There are no GitHub Actions workflows; `just check` locally is the whole CI story. Commits and branches follow `CONTRIBUTING.md`.

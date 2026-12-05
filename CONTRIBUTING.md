@@ -88,7 +88,6 @@ This project uses [`just`](https://github.com/casey/just) as its task runner. Ru
 | `update-ex` | Updates every Elixir dependency to the newest allowed version |
 | `update-py` | Upgrades the `uv` lockfile and syncs it with `uv-upsync` |
 | `benchmark-ex-solution YEAR DAY PART` | Benchmarks a single Elixir solution with `hyperfine` |
-| `benchmark-ex-year YEAR` | Benchmarks every solved Elixir day/part pair for a year |
 
 1. Fork the repository and clone your fork locally
 2. Create a branch following the naming pattern described below
