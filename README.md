@@ -4,7 +4,7 @@
   </a>
 </p>
 
-<p align="left">
+<p align="center">
   <a>
     <img alt="aoc" src="https://img.shields.io/badge/Advent%20of%20Code-FFC93C?style=flat-square&logo=adventofcode&logoColor=000">
   </a>
