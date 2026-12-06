@@ -8,7 +8,7 @@ Personal [Advent of Code](https://adventofcode.com) solutions. Two independent s
 
 ## Read This First
 
-- **real inputs cannot be fetched.** `data/inputs/` is gitignored, AoC serves inputs only behind a session cookie, and there is no download recipe here. Ask for the file, or work from `data/examples/`. Never commit an input
+- **Real inputs cannot be fetched.** `data/inputs/` is gitignored, AoC serves inputs only behind a session cookie, and there is no download recipe here. Ask for the file, or work from `data/examples/`. Never commit an input
 - **`just test-ex` runs every Elixir solution.** There is no `test/` directory, but `mix test` compiles `lib/**/*.ex` first, and those files are top-level scripts, so compiling them *executes* them. Without `data/inputs/` the recipe skips `mix test` and prints a notice, so `just test` and `just check` pass on a fresh checkout but exercise only Python. With the inputs present it runs every solved part, then reports `There are no tests to run`. A partial `data/inputs/` still aborts the compile with `** (File.Error) could not read file "../data/inputs/year_2025/day_<DD>.txt"`
 - **Elixir solutions must be run from inside `elixir/`** - the input path is hardcoded relative to that directory
 
@@ -39,10 +39,10 @@ Day and part numbers are always zero-padded to two digits. A day directory holdi
 
 Every `part_<PP>.py` has the same four sections, in order:
 
-1. a module docstring naming and linking the puzzle, e.g. `"""Day 7: Bridge Repair (#2).` followed by `https://adventofcode.com/2024/day/7`
+1. A module docstring naming and linking the puzzle, e.g. `"""Day 7: Bridge Repair (#2).` followed by `https://adventofcode.com/2024/day/7`
 2. `run(input_data: str) -> int` taking the whole file contents as one string and returning the answer, plus any helpers it needs
 3. `test_run(examples_dir: pathlib.Path) -> None` asserting `run` over `data/examples/` returns the expected answer
-4. an `if __name__ == "__main__":` block with an `argparse` parser taking a required `-f/--filepath`, which reads that file and prints `run`'s result
+4. An `if __name__ == "__main__":` block with an `argparse` parser taking a required `-f/--filepath`, which reads that file and prints `run`'s result
 
 Tests are colocated with the solutions rather than in a `tests/` tree: `python_files` in `python/pyproject.toml` is set so pytest collects the solution files themselves. The `examples_dir` fixture comes from `python/src/year_2024/conftest.py` - **a new year needs its own `conftest.py`**.
 
@@ -50,16 +50,16 @@ Tests are colocated with the solutions rather than in a `tests/` tree: `python_f
 
 Each `part_<PP>.ex` is top-level script code rather than a module wrapper - `elixir <file>` evaluates it directly. Some parts also define a helper module alongside that script code. The shape is:
 
-1. two leading comments naming and linking the puzzle
+1. Two leading comments naming and linking the puzzle
 2. `filepath = "../data/inputs/year_2025/day_<DD>.txt"` - relative to `elixir/`, which is why the run must happen from there
-3. a pipeline from `File.read!` through parsing to the answer
+3. A pipeline from `File.read!` through parsing to the answer
 4. `IO.inspect(answer)`
 
 Elixir solutions read the real input only. They have no example-based test path, unlike the Python ones.
 
 ## When A Solution Lands
 
-Two files outside the solution need updating:
+One file outside the solution needs updating:
 
 - `README.md` - the benchmark row for that day/part, and the star badge for the year. Numbers come from `just benchmark-ex-*` (3 warm-ups, file I/O and parsing included, real input not the example)
 
