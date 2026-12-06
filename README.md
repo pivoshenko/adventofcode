@@ -1,6 +1,6 @@
 <p align="center">
   <a href="https://github.com/pivoshenko/adventofcode">
-    <img alt="adventofcode - My Advent of Code solutions" src="https://raw.githubusercontent.com/pivoshenko/adventofcode/main/assets/preview_social_dark.png" width="800" />
+    <img alt="adventofcode - My Advent of Code solutions" src="https://raw.githubusercontent.com/pivoshenko/adventofcode/main/assets/preview_social_dark.png" width="640" />
   </a>
 </p>
 
