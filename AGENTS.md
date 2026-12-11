@@ -2,9 +2,9 @@
 
 ## Overview
 
-Personal [Advent of Code](https://adventofcode.com) solutions. Two independent stacks live side by side, one per puzzle year: `python/` managed by `uv`, `elixir/` managed by `mix`. No shared library, no framework, no cross-stack code. Each puzzle part is a standalone file that reads an input file and prints one answer. The only thing both stacks share is `data/`.
+Personal [Advent of Code](https://adventofcode.com) solutions. Two independent stacks live side by side, one per puzzle year: `python/` managed by [`uv`](https://docs.astral.sh/uv), `elixir/` managed by `mix`. No shared library, no framework, no cross-stack code. Each puzzle part is a standalone file that reads an input file and prints one answer. The only thing both stacks share is `data/`.
 
-`just` is the task runner - `just --list` and `CONTRIBUTING.md` carry the full recipe table. `AGENTS.md` is a symlink to this file.
+[`just`](https://github.com/casey/just) is the task runner - `just --list` and `CONTRIBUTING.md` carry the full recipe table.
 
 ## Read This First
 
@@ -44,7 +44,7 @@ Every `part_<PP>.py` has the same four sections, in order:
 3. `test_run(examples_dir: pathlib.Path) -> None` asserting `run` over `data/examples/` returns the expected answer
 4. An `if __name__ == "__main__":` block with an `argparse` parser taking a required `-f/--filepath`, which reads that file and prints `run`'s result
 
-Tests are colocated with the solutions rather than in a `tests/` tree: `python_files` in `python/pyproject.toml` is set so pytest collects the solution files themselves. The `examples_dir` fixture comes from `python/src/year_2024/conftest.py` - **a new year needs its own `conftest.py`**.
+Tests are colocated with the solutions rather than in a `tests/` tree: `python_files` in `python/pyproject.toml` is set so [pytest](https://github.com/pytest-dev/pytest) collects the solution files themselves. The `examples_dir` fixture comes from `python/src/year_2024/conftest.py` - **a new year needs its own `conftest.py`**.
 
 ### Elixir
 

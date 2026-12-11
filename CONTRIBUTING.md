@@ -7,14 +7,13 @@
     - [How to Submit an Enhancement](#how-to-submit-an-enhancement)
   - [Code Contributions](#code-contributions)
     - [Local Development](#local-development)
-    - [CI/CD](#cicd)
     - [Branches](#branches)
     - [Commits](#commits)
     - [Pull Requests](#pull-requests)
 
 Thank you for taking the time to contribute.
 
-These guidelines are shared across repositories. Maintainers may adapt them when needed.
+These guidelines are intended to make contributions consistent and easy to review across repositories. They are guidance, not hard instructions, and maintainers may adapt them when needed.
 
 ## Reporting Bugs
 
@@ -35,8 +34,7 @@ Open a bug report and provide the following:
 - Relevant environment details (for example OS, runtime, browser, framework versions)
 - Logs, stack traces, screenshots, or recordings when useful
 
-If the issue is intermittent, describe how often it happens and known triggers.
-If the issue appeared after a change, mention the last known working version or commit if available.
+If the issue is intermittent, describe how often it happens and known triggers. If the issue appeared after a change, mention the last known working version or commit if available.
 
 ## Suggesting Enhancements
 
@@ -59,62 +57,59 @@ Concrete examples, API sketches, UI mockups, or references are helpful when rele
 
 ### Local Development
 
-This project needs Elixir with `mix` (2025 solutions) and Python with `uv` (2024 solutions), plus [`just`](https://github.com/casey/just) as the task runner.
+This project needs Elixir with `mix` (2025 solutions) and Python with [`uv`](https://docs.astral.sh/uv) (2024 solutions), plus [betterleaks](https://github.com/betterleaks/betterleaks) for the leak scan and [`hyperfine`](https://github.com/sharkdp/hyperfine) for benchmarks.
 
-Run `just --list` for the full set of recipes. These are the ones you need day to day:
+This project uses [`just`](https://github.com/casey/just) as its task runner. Run `just --list` for the full set; these are the ones you need day to day:
 
 | Command | What it does |
 | --- | --- |
-| `default` | Lists all available recipes |
-| `install` | Installs dependencies for both stacks |
-| `install-ex` | Installs Elixir dependencies |
-| `install-py` | Installs Python dependencies |
-| `format` | Formats code in both stacks |
-| `format-ex` | Formats Elixir code |
-| `format-py` | Upgrades Python syntax to 3.14 and formats it |
-| `lint` | Lints code in both stacks |
-| `lint-ex` | Checks Elixir formatting without rewriting anything |
-| `lint-py` | Lints and type-checks the Python code |
-| `test` | Runs tests for both stacks |
-| `test-ex` | Runs Elixir tests |
-| `test-py` | Runs Python tests |
-| `audit` | Checks dependencies in both stacks for known problems and the git history for leaked secrets |
-| `audit-ex` | Checks the Elixir dependencies for retired Hex packages |
-| `audit-py` | Checks the Python dependencies for known vulnerabilities (uv) |
-| `audit-leaks` | Scans the git history for leaked secrets with betterleaks |
-| `check` | Runs `lint`, `audit`, then `test` |
-| `refresh` | Runs `install`, `update`, `format`, then `check` |
-| `update` | Updates dependencies in both stacks |
-| `update-ex` | Updates every Elixir dependency to the newest allowed version |
-| `update-py` | Upgrades the `uv` lockfile and syncs it with `uv-upsync` |
-| `benchmark-ex-solution YEAR DAY PART` | Benchmarks a single Elixir solution with `hyperfine` |
+| `just default` | Lists all available recipes |
+| `just install` | Installs dependencies for both stacks |
+| `just install-ex` | Installs Elixir dependencies |
+| `just install-py` | Installs Python dependencies |
+| `just format` | Formats code in both stacks |
+| `just format-ex` | Formats Elixir code |
+| `just format-py` | Upgrades Python syntax to 3.14 and formats it |
+| `just lint` | Lints code in both stacks |
+| `just lint-ex` | Checks Elixir formatting without rewriting anything |
+| `just lint-py` | Lints and type-checks the Python code |
+| `just test` | Runs tests for both stacks |
+| `just test-ex` | Runs Elixir tests |
+| `just test-py` | Runs Python tests |
+| `just audit` | Checks dependencies in both stacks for known problems and the git history for leaked secrets |
+| `just audit-ex` | Checks the Elixir dependencies for retired [Hex](https://hex.pm) packages |
+| `just audit-py` | Checks the Python dependencies for known vulnerabilities (uv) |
+| `just audit-leaks` | Scans the git history for leaked secrets with betterleaks |
+| `just check` | Runs `lint`, `audit`, then `test` |
+| `just refresh` | Runs `install`, `update`, `format`, then `check` |
+| `just update` | Updates dependencies in both stacks |
+| `just update-ex` | Updates every Elixir dependency to the newest allowed version |
+| `just update-py` | Upgrades the `uv` lockfile and syncs it with [`uv-upsync`](https://github.com/pivoshenko/uv-upsync) |
+| `just benchmark-ex-solution YEAR DAY PART` | Benchmarks a single Elixir solution with `hyperfine` |
 
 1. Fork the repository and clone your fork locally
-2. Create a branch following the naming pattern described below
-3. Run `just check` before opening a pull request
+2. Create a branch using the naming pattern described below
+3. Make your changes, then run `just check` before opening a pull request
 
 > [!IMPORTANT]
 > Behavioral code changes should include or update tests.
 
-### CI/CD
-
-This repository has no GitHub Actions workflows; run the checks above locally before opening a pull request.
+There are no GitHub Actions workflows, so `just check` locally is the whole gate.
 
 ### Branches
 
-Branch names follow the pattern `<type>/<short-description>` using the same type prefixes as commits.
-The description should be lowercase kebab-case, brief, and specific enough to identify the change at a glance.
+Branch names follow the pattern `<type>/<short-description>` using the same type prefixes as commits. The description should be lowercase kebab-case, brief, and specific enough to identify the change at a glance.
 
 Examples:
 
 ```
-feat/github-token-refresh
-fix/private-repo-archive-auth
-docs/update-sync-flow-diagram
-refactor/mcps-schema-alignment
+feat/2025-day-12
+fix/2024-day-07-concatenation
+docs/elixir-run-notes
+build/just-audit-recipe
 ```
 
-A branch covering multiple unrelated changes should be split. One concern per branch makes review and bisect easier.
+A branch covering multiple unrelated changes should be split. One concern per branch makes review and bisect much easier.
 
 ### Commits
 
@@ -131,7 +126,7 @@ This project follows [Conventional Commits](https://www.conventionalcommits.org/
 ```
 
 - **type** - one of the prefixes from the table below
-- **scope** - the module, command, or area being changed (e.g. `sync`, `mcps`, `github`, `landing`, `config`); omit when the change is cross-cutting
+- **scope** - the module, command, or area being changed (e.g. `2025`, `python`, `elixir`, `just`, `deps`, `readme`); omit when the change is truly cross-cutting
 - **subject** - imperative mood, lowercase, no trailing period, 72 characters or fewer
 - **body** - optional; use it to explain *why*, not *what*; wrap at 72 characters
 
@@ -146,7 +141,7 @@ This project follows [Conventional Commits](https://www.conventionalcommits.org/
 | `test`     | Adding, updating, or fixing tests without changing production code                                      |
 | `chore`    | Maintenance tasks that don't affect source code or tests (dependency bumps, config tweaks, .gitignore)  |
 | `ci`       | Changes to CI/CD configuration and scripts (GitHub Actions, workflows, pipelines)                       |
-| `build`    | Changes to the build system or external dependencies (Cargo.toml, build scripts, Makefile)              |
+| `build`    | Changes to the build system or external dependencies (manifests, build scripts, justfile)               |
 | `perf`     | A code change that improves performance without altering functionality                                  |
 | `style`    | Formatting-only changes (whitespace, semicolons, linting) with no logic changes                         |
 | `design`   | Changes to visual or UI design assets and layout                                                        |
@@ -155,10 +150,10 @@ This project follows [Conventional Commits](https://www.conventionalcommits.org/
 **Examples**
 
 ```
-feat(sync): support skills source sub-directory selection
-fix(github): url-encode git refs in API tarball endpoint
-refactor(mcps): align mcps[] schema with skills[]
-docs(config): document browser URL auto-rewriting for --config
+feat(2025): solve day 12 part 1
+fix(python): read the example file relative to the examples dir
+build(just): scan git history for leaks with betterleaks
+docs(readme): add the day 11 benchmark row
 ```
 
 ### Pull Requests
