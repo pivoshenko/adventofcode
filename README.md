@@ -8,18 +8,11 @@
 </p>
 
 <p align="center">
-  <a>
-    <img alt="aoc" src="https://img.shields.io/badge/Advent%20of%20Code-FFC93C?style=flat-square&logo=adventofcode&logoColor=000">
-  </a>
-  <a href="https://adventofcode.com/2024">
-    <img alt="2024" src="https://img.shields.io/badge/2024-★_43/50-24273A?style=flat-square&logo=adventofcode&labelColor=0A6847">
-  </a>
-  <a href="https://adventofcode.com/2025">
-    <img alt="2025" src="https://img.shields.io/badge/2025-★_18/24-24273A?style=flat-square&logo=adventofcode&labelColor=0A6847">
-  </a>
-  <a href="https://stand-with-ukraine.pp.ua/">
-    <img alt="StandWithUkraine" src="https://img.shields.io/badge/Support-Ukraine-FFC93C?style=flat-square&labelColor=07689F">
-  </a>
+  <img alt="Advent of Code" src="https://img.shields.io/badge/Advent%20of%20Code-ffc93c?style=flat-square&logo=adventofcode&logoColor=000">
+  <a href="https://adventofcode.com/2024"><img alt="2024" src="https://img.shields.io/badge/2024-★_43/50-24273a?style=flat-square&logo=adventofcode&labelColor=0a6847"></a>
+  <a href="https://adventofcode.com/2025"><img alt="2025" src="https://img.shields.io/badge/2025-★_18/24-24273a?style=flat-square&logo=adventofcode&labelColor=0a6847"></a>
+  <a href="https://github.com/pivoshenko/adventofcode/blob/main/LICENSE"><img alt="License" src="https://img.shields.io/badge/License-MIT-0a6847?style=flat-square&logo=opensourceinitiative&logoColor=white"></a>
+  <a href="https://stand-with-ukraine.pp.ua"><img alt="Stand with Ukraine" src="https://img.shields.io/badge/Stand_With-Ukraine-ffd700?style=flat-square&labelColor=0057b7"></a>
 </p>
 
 ## Overview
