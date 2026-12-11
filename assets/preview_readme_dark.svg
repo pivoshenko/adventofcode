@@ -1,0 +1,164 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 640" width="1280" height="640" font-family="'JetBrainsMono Nerd Font Mono','JetBrainsMono NFM',ui-monospace,Menlo,monospace">
+  <text x="60" y="148" font-size="88" font-weight="700" fill="#e7e5e4" xml:space="preserve">advent<tspan fill="#d4b070">of</tspan>code</text>
+  <text x="1220" y="142" font-size="64" fill="#d4b070" text-anchor="end">&#xf005;</text>
+  <g transform="translate(0 -20)">
+  <rect x="60" y="226" width="640" height="366" rx="12" fill="#181818" stroke="#2a2a2a" stroke-width="2"/>
+  <line x1="60" y1="282" x2="700" y2="282" stroke="#2a2a2a" stroke-width="2"/>
+  <text x="84" y="264" font-size="28" fill="#e7e5e4" xml:space="preserve">2024 <tspan fill="#8aaf86">python</tspan></text>
+  <rect x="96" y="302" width="104" height="42" rx="6" fill="#212121" stroke="#d4b070" stroke-opacity="0.45" stroke-width="2"/>
+  <text x="108" y="333" font-size="28" fill="#a8a29e">01</text>
+  <text x="152" y="332" font-size="24" fill="#d4b070">&#xf005;</text>
+  <text x="172" y="332" font-size="24" fill="#d4b070">&#xf005;</text>
+  <rect x="212" y="302" width="104" height="42" rx="6" fill="#212121" stroke="#d4b070" stroke-opacity="0.45" stroke-width="2"/>
+  <text x="224" y="333" font-size="28" fill="#a8a29e">02</text>
+  <text x="268" y="332" font-size="24" fill="#d4b070">&#xf005;</text>
+  <text x="288" y="332" font-size="24" fill="#d4b070">&#xf005;</text>
+  <rect x="328" y="302" width="104" height="42" rx="6" fill="#212121" stroke="#d4b070" stroke-opacity="0.45" stroke-width="2"/>
+  <text x="340" y="333" font-size="28" fill="#a8a29e">03</text>
+  <text x="384" y="332" font-size="24" fill="#d4b070">&#xf005;</text>
+  <text x="404" y="332" font-size="24" fill="#d4b070">&#xf005;</text>
+  <rect x="444" y="302" width="104" height="42" rx="6" fill="#212121" stroke="#d4b070" stroke-opacity="0.45" stroke-width="2"/>
+  <text x="456" y="333" font-size="28" fill="#a8a29e">04</text>
+  <text x="500" y="332" font-size="24" fill="#d4b070">&#xf005;</text>
+  <text x="520" y="332" font-size="24" fill="#d4b070">&#xf005;</text>
+  <rect x="560" y="302" width="104" height="42" rx="6" fill="#212121" stroke="#d4b070" stroke-opacity="0.45" stroke-width="2"/>
+  <text x="572" y="333" font-size="28" fill="#a8a29e">05</text>
+  <text x="616" y="332" font-size="24" fill="#d4b070">&#xf005;</text>
+  <text x="636" y="332" font-size="24" fill="#d4b070">&#xf005;</text>
+  <rect x="96" y="354" width="104" height="42" rx="6" fill="#212121" stroke="#2a2a2a" stroke-width="2"/>
+  <text x="108" y="385" font-size="28" fill="#a8a29e">06</text>
+  <text x="152" y="384" font-size="24" fill="#babcd8">&#xf005;</text>
+  <text x="172" y="384" font-size="24" fill="#57534e">&#xf006;</text>
+  <rect x="212" y="354" width="104" height="42" rx="6" fill="#212121" stroke="#d4b070" stroke-opacity="0.45" stroke-width="2"/>
+  <text x="224" y="385" font-size="28" fill="#a8a29e">07</text>
+  <text x="268" y="384" font-size="24" fill="#d4b070">&#xf005;</text>
+  <text x="288" y="384" font-size="24" fill="#d4b070">&#xf005;</text>
+  <rect x="328" y="354" width="104" height="42" rx="6" fill="#212121" stroke="#d4b070" stroke-opacity="0.45" stroke-width="2"/>
+  <text x="340" y="385" font-size="28" fill="#a8a29e">08</text>
+  <text x="384" y="384" font-size="24" fill="#d4b070">&#xf005;</text>
+  <text x="404" y="384" font-size="24" fill="#d4b070">&#xf005;</text>
+  <rect x="444" y="354" width="104" height="42" rx="6" fill="#212121" stroke="#d4b070" stroke-opacity="0.45" stroke-width="2"/>
+  <text x="456" y="385" font-size="28" fill="#a8a29e">09</text>
+  <text x="500" y="384" font-size="24" fill="#d4b070">&#xf005;</text>
+  <text x="520" y="384" font-size="24" fill="#d4b070">&#xf005;</text>
+  <rect x="560" y="354" width="104" height="42" rx="6" fill="#212121" stroke="#d4b070" stroke-opacity="0.45" stroke-width="2"/>
+  <text x="572" y="385" font-size="28" fill="#a8a29e">10</text>
+  <text x="616" y="384" font-size="24" fill="#d4b070">&#xf005;</text>
+  <text x="636" y="384" font-size="24" fill="#d4b070">&#xf005;</text>
+  <rect x="96" y="406" width="104" height="42" rx="6" fill="#212121" stroke="#d4b070" stroke-opacity="0.45" stroke-width="2"/>
+  <text x="108" y="437" font-size="28" fill="#a8a29e">11</text>
+  <text x="152" y="436" font-size="24" fill="#d4b070">&#xf005;</text>
+  <text x="172" y="436" font-size="24" fill="#d4b070">&#xf005;</text>
+  <rect x="212" y="406" width="104" height="42" rx="6" fill="#212121" stroke="#2a2a2a" stroke-width="2"/>
+  <text x="224" y="437" font-size="28" fill="#a8a29e">12</text>
+  <text x="268" y="436" font-size="24" fill="#babcd8">&#xf005;</text>
+  <text x="288" y="436" font-size="24" fill="#57534e">&#xf006;</text>
+  <rect x="328" y="406" width="104" height="42" rx="6" fill="#212121" stroke="#d4b070" stroke-opacity="0.45" stroke-width="2"/>
+  <text x="340" y="437" font-size="28" fill="#a8a29e">13</text>
+  <text x="384" y="436" font-size="24" fill="#d4b070">&#xf005;</text>
+  <text x="404" y="436" font-size="24" fill="#d4b070">&#xf005;</text>
+  <rect x="444" y="406" width="104" height="42" rx="6" fill="#212121" stroke="#d4b070" stroke-opacity="0.45" stroke-width="2"/>
+  <text x="456" y="437" font-size="28" fill="#a8a29e">14</text>
+  <text x="500" y="436" font-size="24" fill="#d4b070">&#xf005;</text>
+  <text x="520" y="436" font-size="24" fill="#d4b070">&#xf005;</text>
+  <rect x="560" y="406" width="104" height="42" rx="6" fill="#212121" stroke="#2a2a2a" stroke-width="2"/>
+  <text x="572" y="437" font-size="28" fill="#a8a29e">15</text>
+  <text x="616" y="436" font-size="24" fill="#babcd8">&#xf005;</text>
+  <text x="636" y="436" font-size="24" fill="#57534e">&#xf006;</text>
+  <rect x="96" y="458" width="104" height="42" rx="6" fill="#212121" stroke="#2a2a2a" stroke-width="2"/>
+  <text x="108" y="489" font-size="28" fill="#a8a29e">16</text>
+  <text x="152" y="488" font-size="24" fill="#babcd8">&#xf005;</text>
+  <text x="172" y="488" font-size="24" fill="#57534e">&#xf006;</text>
+  <rect x="212" y="458" width="104" height="42" rx="6" fill="#212121" stroke="#2a2a2a" stroke-width="2"/>
+  <text x="224" y="489" font-size="28" fill="#a8a29e">17</text>
+  <text x="268" y="488" font-size="24" fill="#babcd8">&#xf005;</text>
+  <text x="288" y="488" font-size="24" fill="#57534e">&#xf006;</text>
+  <rect x="328" y="458" width="104" height="42" rx="6" fill="#212121" stroke="#2a2a2a" stroke-width="2"/>
+  <text x="340" y="489" font-size="28" fill="#a8a29e">18</text>
+  <text x="384" y="488" font-size="24" fill="#babcd8">&#xf005;</text>
+  <text x="404" y="488" font-size="24" fill="#57534e">&#xf006;</text>
+  <rect x="444" y="458" width="104" height="42" rx="6" fill="#212121" stroke="#d4b070" stroke-opacity="0.45" stroke-width="2"/>
+  <text x="456" y="489" font-size="28" fill="#a8a29e">19</text>
+  <text x="500" y="488" font-size="24" fill="#d4b070">&#xf005;</text>
+  <text x="520" y="488" font-size="24" fill="#d4b070">&#xf005;</text>
+  <rect x="560" y="458" width="104" height="42" rx="6" fill="#212121" stroke="#d4b070" stroke-opacity="0.45" stroke-width="2"/>
+  <text x="572" y="489" font-size="28" fill="#a8a29e">20</text>
+  <text x="616" y="488" font-size="24" fill="#d4b070">&#xf005;</text>
+  <text x="636" y="488" font-size="24" fill="#d4b070">&#xf005;</text>
+  <rect x="96" y="510" width="104" height="42" rx="6" fill="#212121" stroke="#2a2a2a" stroke-width="2"/>
+  <text x="108" y="541" font-size="28" fill="#57534e">21</text>
+  <text x="152" y="540" font-size="24" fill="#57534e">&#xf006;</text>
+  <text x="172" y="540" font-size="24" fill="#57534e">&#xf006;</text>
+  <rect x="212" y="510" width="104" height="42" rx="6" fill="#212121" stroke="#2a2a2a" stroke-width="2"/>
+  <text x="224" y="541" font-size="28" fill="#a8a29e">22</text>
+  <text x="268" y="540" font-size="24" fill="#babcd8">&#xf005;</text>
+  <text x="288" y="540" font-size="24" fill="#57534e">&#xf006;</text>
+  <rect x="328" y="510" width="104" height="42" rx="6" fill="#212121" stroke="#d4b070" stroke-opacity="0.45" stroke-width="2"/>
+  <text x="340" y="541" font-size="28" fill="#a8a29e">23</text>
+  <text x="384" y="540" font-size="24" fill="#d4b070">&#xf005;</text>
+  <text x="404" y="540" font-size="24" fill="#d4b070">&#xf005;</text>
+  <rect x="444" y="510" width="104" height="42" rx="6" fill="#212121" stroke="#2a2a2a" stroke-width="2"/>
+  <text x="456" y="541" font-size="28" fill="#a8a29e">24</text>
+  <text x="500" y="540" font-size="24" fill="#babcd8">&#xf005;</text>
+  <text x="520" y="540" font-size="24" fill="#57534e">&#xf006;</text>
+  <rect x="560" y="510" width="104" height="42" rx="6" fill="#212121" stroke="#2a2a2a" stroke-width="2"/>
+  <text x="572" y="541" font-size="28" fill="#a8a29e">25</text>
+  <text x="616" y="540" font-size="24" fill="#babcd8">&#xf005;</text>
+  <text x="636" y="540" font-size="24" fill="#57534e">&#xf006;</text>
+  <rect x="720" y="226" width="500" height="366" rx="12" fill="#181818" stroke="#2a2a2a" stroke-width="2"/>
+  <line x1="720" y1="282" x2="1220" y2="282" stroke="#2a2a2a" stroke-width="2"/>
+  <text x="744" y="264" font-size="28" fill="#e7e5e4" xml:space="preserve">2025 <tspan fill="#aa89c2">elixir</tspan></text>
+  <rect x="744" y="302" width="104" height="42" rx="6" fill="#212121" stroke="#d4b070" stroke-opacity="0.45" stroke-width="2"/>
+  <text x="756" y="333" font-size="28" fill="#a8a29e">01</text>
+  <text x="800" y="332" font-size="24" fill="#d4b070">&#xf005;</text>
+  <text x="820" y="332" font-size="24" fill="#d4b070">&#xf005;</text>
+  <rect x="860" y="302" width="104" height="42" rx="6" fill="#212121" stroke="#d4b070" stroke-opacity="0.45" stroke-width="2"/>
+  <text x="872" y="333" font-size="28" fill="#a8a29e">02</text>
+  <text x="916" y="332" font-size="24" fill="#d4b070">&#xf005;</text>
+  <text x="936" y="332" font-size="24" fill="#d4b070">&#xf005;</text>
+  <rect x="976" y="302" width="104" height="42" rx="6" fill="#212121" stroke="#d4b070" stroke-opacity="0.45" stroke-width="2"/>
+  <text x="988" y="333" font-size="28" fill="#a8a29e">03</text>
+  <text x="1032" y="332" font-size="24" fill="#d4b070">&#xf005;</text>
+  <text x="1052" y="332" font-size="24" fill="#d4b070">&#xf005;</text>
+  <rect x="1092" y="302" width="104" height="42" rx="6" fill="#212121" stroke="#d4b070" stroke-opacity="0.45" stroke-width="2"/>
+  <text x="1104" y="333" font-size="28" fill="#a8a29e">04</text>
+  <text x="1148" y="332" font-size="24" fill="#d4b070">&#xf005;</text>
+  <text x="1168" y="332" font-size="24" fill="#d4b070">&#xf005;</text>
+  <rect x="744" y="354" width="104" height="42" rx="6" fill="#212121" stroke="#2a2a2a" stroke-width="2"/>
+  <text x="756" y="385" font-size="28" fill="#a8a29e">05</text>
+  <text x="800" y="384" font-size="24" fill="#babcd8">&#xf005;</text>
+  <text x="820" y="384" font-size="24" fill="#57534e">&#xf006;</text>
+  <rect x="860" y="354" width="104" height="42" rx="6" fill="#212121" stroke="#2a2a2a" stroke-width="2"/>
+  <text x="872" y="385" font-size="28" fill="#a8a29e">06</text>
+  <text x="916" y="384" font-size="24" fill="#babcd8">&#xf005;</text>
+  <text x="936" y="384" font-size="24" fill="#57534e">&#xf006;</text>
+  <rect x="976" y="354" width="104" height="42" rx="6" fill="#212121" stroke="#2a2a2a" stroke-width="2"/>
+  <text x="988" y="385" font-size="28" fill="#a8a29e">07</text>
+  <text x="1032" y="384" font-size="24" fill="#babcd8">&#xf005;</text>
+  <text x="1052" y="384" font-size="24" fill="#57534e">&#xf006;</text>
+  <rect x="1092" y="354" width="104" height="42" rx="6" fill="#212121" stroke="#d4b070" stroke-opacity="0.45" stroke-width="2"/>
+  <text x="1104" y="385" font-size="28" fill="#a8a29e">08</text>
+  <text x="1148" y="384" font-size="24" fill="#d4b070">&#xf005;</text>
+  <text x="1168" y="384" font-size="24" fill="#d4b070">&#xf005;</text>
+  <rect x="744" y="406" width="104" height="42" rx="6" fill="#212121" stroke="#2a2a2a" stroke-width="2"/>
+  <text x="756" y="437" font-size="28" fill="#a8a29e">09</text>
+  <text x="800" y="436" font-size="24" fill="#babcd8">&#xf005;</text>
+  <text x="820" y="436" font-size="24" fill="#57534e">&#xf006;</text>
+  <rect x="860" y="406" width="104" height="42" rx="6" fill="#212121" stroke="#2a2a2a" stroke-width="2"/>
+  <text x="872" y="437" font-size="28" fill="#a8a29e">10</text>
+  <text x="916" y="436" font-size="24" fill="#babcd8">&#xf005;</text>
+  <text x="936" y="436" font-size="24" fill="#57534e">&#xf006;</text>
+  <rect x="976" y="406" width="104" height="42" rx="6" fill="#212121" stroke="#2a2a2a" stroke-width="2"/>
+  <text x="988" y="437" font-size="28" fill="#a8a29e">11</text>
+  <text x="1032" y="436" font-size="24" fill="#babcd8">&#xf005;</text>
+  <text x="1052" y="436" font-size="24" fill="#57534e">&#xf006;</text>
+  <rect x="1092" y="406" width="104" height="42" rx="6" fill="#212121" stroke="#2a2a2a" stroke-width="2"/>
+  <text x="1104" y="437" font-size="28" fill="#a8a29e">12</text>
+  <text x="1148" y="436" font-size="24" fill="#babcd8">&#xf005;</text>
+  <text x="1168" y="436" font-size="24" fill="#57534e">&#xf006;</text>
+  <text x="748" y="489" font-size="24" fill="#d4b070" xml:space="preserve">&#xf005;&#xf005;</text>
+  <text x="804" y="489" font-size="28" fill="#a8a29e">both parts</text>
+  <text x="748" y="541" font-size="24" xml:space="preserve"><tspan fill="#babcd8">&#xf005;</tspan><tspan fill="#57534e">&#xf006;</tspan></text>
+  <text x="804" y="541" font-size="28" fill="#a8a29e">part one only</text>
+  </g>
+</svg>
