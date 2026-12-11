@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 640" width="1280" height="640" font-family="'JetBrainsMono Nerd Font Mono','JetBrainsMono NFM',ui-monospace,Menlo,monospace">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 43 1280 570" width="1280" height="570" font-family="'JetBrainsMono Nerd Font Mono','JetBrainsMono NFM',ui-monospace,Menlo,monospace">
   <text x="60" y="148" font-size="88" font-weight="700" fill="#e7e5e4" xml:space="preserve">advent<tspan fill="#d4b070">of</tspan>code</text>
   <text x="1220" y="142" font-size="64" fill="#d4b070" text-anchor="end">&#xf005;</text>
   <g transform="translate(0 -20)">
