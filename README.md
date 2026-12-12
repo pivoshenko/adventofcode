@@ -11,7 +11,6 @@
   <img alt="Advent of Code" src="https://img.shields.io/badge/Advent%20of%20Code-ffc93c?style=flat-square&logo=adventofcode&logoColor=000">
   <a href="https://adventofcode.com/2024"><img alt="2024" src="https://img.shields.io/badge/2024-★_43/50-24273a?style=flat-square&logo=adventofcode&labelColor=0a6847"></a>
   <a href="https://adventofcode.com/2025"><img alt="2025" src="https://img.shields.io/badge/2025-★_18/24-24273a?style=flat-square&logo=adventofcode&labelColor=0a6847"></a>
-  <a href="https://github.com/pivoshenko/adventofcode/blob/main/LICENSE"><img alt="License" src="https://img.shields.io/badge/License-MIT-0a6847?style=flat-square&logo=opensourceinitiative&logoColor=white"></a>
   <a href="https://stand-with-ukraine.pp.ua"><img alt="Stand with Ukraine" src="https://img.shields.io/badge/Stand_With-Ukraine-ffd700?style=flat-square&labelColor=0057b7"></a>
 </p>
 
@@ -71,7 +70,7 @@ Performance measured with [Hyperfine](https://github.com/sharkdp/hyperfine) (3 w
 | [#17 Chronospatial Computer](python/src/year_2024/day_17/) | 109.4 ms ± 47.2 ms  | NA                  |
 | [#18 RAM Run](python/src/year_2024/day_18/)                | 109.6 ms ± 32.7 ms  | NA                  |
 | [#19 Linen Layout](python/src/year_2024/day_19/)           | 702.0 ms ± 86.0 ms  | 1.326 s ± 0.134 s   |
-| [#20 Race Condition](python/src/year_2024/day_20/)         | 156.2 ms ± 64.7 ms  | 6.078 s ±  0.231 s  |
+| [#20 Race Condition](python/src/year_2024/day_20/)         | 156.2 ms ± 64.7 ms  | 6.078 s ± 0.231 s   |
 | [#21 Keypad Conundrum](python/src/year_2024/day_21/)       | NA                  | NA                  |
 | [#22 Monkey Market](python/src/year_2024/day_22/)          | 1.459 s ± 0.253 s   | NA                  |
 | [#23 LAN Party](python/src/year_2024/day_23/)              | 77.2 ms ± 21.9 ms   | 93.1 ms ± 22.4 ms   |
