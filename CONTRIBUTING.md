@@ -61,31 +61,31 @@ This project needs Elixir with `mix` (2025 solutions) and Python with [`uv`](htt
 
 This project uses [`just`](https://github.com/casey/just) as its task runner. Run `just --list` for the full set; these are the ones you need day to day:
 
-| Command | What it does |
-| --- | --- |
-| `just default` | Lists all available recipes |
-| `just install` | Installs dependencies for both stacks |
-| `just install-ex` | Installs Elixir dependencies |
-| `just install-py` | Installs Python dependencies |
-| `just format` | Formats code in both stacks |
-| `just format-ex` | Formats Elixir code |
-| `just format-py` | Upgrades Python syntax to 3.14 and formats it |
-| `just lint` | Lints code in both stacks |
-| `just lint-ex` | Checks Elixir formatting without rewriting anything |
-| `just lint-py` | Lints and type-checks the Python code |
-| `just test` | Runs tests for both stacks |
-| `just test-ex` | Runs Elixir tests |
-| `just test-py` | Runs Python tests |
-| `just audit` | Checks dependencies in both stacks for known problems and the git history for leaked secrets |
-| `just audit-ex` | Checks the Elixir dependencies for retired [Hex](https://hex.pm) packages |
-| `just audit-py` | Checks the Python dependencies for known vulnerabilities (uv) |
-| `just audit-leaks` | Scans the git history for leaked secrets with betterleaks |
-| `just check` | Runs `lint`, `audit`, then `test` |
-| `just refresh` | Runs `install`, `update`, `format`, then `check` |
-| `just update` | Updates dependencies in both stacks |
-| `just update-ex` | Updates every Elixir dependency to the newest allowed version |
-| `just update-py` | Upgrades the `uv` lockfile and syncs it with [`uv-upsync`](https://github.com/pivoshenko/uv-upsync) |
-| `just benchmark-ex-solution YEAR DAY PART` | Benchmarks a single Elixir solution with `hyperfine` |
+| Command                                    | What it does                                                                                        |
+| ------------------------------------------ | --------------------------------------------------------------------------------------------------- |
+| `just default`                             | Lists all available recipes                                                                         |
+| `just install`                             | Installs dependencies for both stacks                                                               |
+| `just install-ex`                          | Installs Elixir dependencies                                                                        |
+| `just install-py`                          | Installs Python dependencies                                                                        |
+| `just format`                              | Formats code in both stacks                                                                         |
+| `just format-ex`                           | Formats Elixir code                                                                                 |
+| `just format-py`                           | Upgrades Python syntax to 3.14 and formats it                                                       |
+| `just lint`                                | Lints code in both stacks                                                                           |
+| `just lint-ex`                             | Checks Elixir formatting without rewriting anything                                                 |
+| `just lint-py`                             | Lints and type-checks the Python code                                                               |
+| `just test`                                | Runs tests for both stacks                                                                          |
+| `just test-ex`                             | Runs Elixir tests                                                                                   |
+| `just test-py`                             | Runs Python tests                                                                                   |
+| `just audit`                               | Checks dependencies in both stacks for known problems and the git history for leaked secrets        |
+| `just audit-ex`                            | Checks the Elixir dependencies for retired [Hex](https://hex.pm) packages                           |
+| `just audit-py`                            | Checks the Python dependencies for known vulnerabilities (uv)                                       |
+| `just audit-leaks`                         | Scans the git history for leaked secrets with betterleaks                                           |
+| `just check`                               | Runs `lint`, `audit`, then `test`                                                                   |
+| `just refresh`                             | Runs `install`, `update`, `format`, then `check`                                                    |
+| `just update`                              | Updates dependencies in both stacks                                                                 |
+| `just update-ex`                           | Updates every Elixir dependency to the newest allowed version                                       |
+| `just update-py`                           | Upgrades the `uv` lockfile and syncs it with [`uv-upsync`](https://github.com/pivoshenko/uv-upsync) |
+| `just benchmark-ex-solution YEAR DAY PART` | Benchmarks a single Elixir solution with `hyperfine`                                                |
 
 1. Fork the repository and clone your fork locally
 2. Create a branch using the naming pattern described below
@@ -128,7 +128,7 @@ This project follows [Conventional Commits](https://www.conventionalcommits.org/
 - **type** - one of the prefixes from the table below
 - **scope** - the module, command, or area being changed (e.g. `2025`, `python`, `elixir`, `just`, `deps`, `readme`); omit when the change is truly cross-cutting
 - **subject** - imperative mood, lowercase, no trailing period, 72 characters or fewer
-- **body** - optional; use it to explain *why*, not *what*; wrap at 72 characters
+- **body** - optional; use it to explain _why_, not _what_; wrap at 72 characters
 
 **Type prefixes**
 
