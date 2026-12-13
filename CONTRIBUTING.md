@@ -69,7 +69,7 @@ This project uses [`just`](https://github.com/casey/just) as its task runner. Ru
 | `just install-py`                          | Installs Python dependencies                                                                        |
 | `just format`                              | Formats code in both stacks                                                                         |
 | `just format-ex`                           | Formats Elixir code                                                                                 |
-| `just format-py`                           | Upgrades Python syntax to 3.14 and formats it                                                       |
+| `just format-py`                           | Upgrades Python syntax to 3.15 and formats it                                                       |
 | `just lint`                                | Lints code in both stacks                                                                           |
 | `just lint-ex`                             | Checks Elixir formatting without rewriting anything                                                 |
 | `just lint-py`                             | Lints and type-checks the Python code                                                               |
